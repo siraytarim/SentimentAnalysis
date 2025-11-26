@@ -1,0 +1,4 @@
+from ucimlrepo import fetch_ucirepo
+
+recipe_reviews_and_user_feedback = fetch_ucirepo(id=911)
+recipe_reviews_and_user_feedback
